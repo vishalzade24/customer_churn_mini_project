@@ -1,0 +1,11 @@
+customer_id,gender,tenure_months,contract,monthly_charges,churn
+C001,Male,2,Monthly,80,Yes
+C002,Female,24,Yearly,50,No
+C003,Male,3,Monthly,90,Yes
+C004,Female,36,Yearly,45,No
+C005,Male,5,Monthly,85,Yes
+C006,Female,18,Yearly,60,No
+C007,Male,1,Monthly,95,Yes
+C008,Female,30,Yearly,55,No
+C009,Male,8,Monthly,75,Yes
+C010,Female,12,Monthly,70,No
